@@ -1,0 +1,32 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #07090d;
+  overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#wrap {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  background: #07090d;
+  image-rendering: auto;
+  outline: none;
+  cursor: crosshair;
+}
+
+.nojs {
+  color: #d8c9a3;
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  padding-top: 40vh;
+}

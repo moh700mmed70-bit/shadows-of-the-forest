@@ -1,0 +1,11 @@
+{
+  "name": "shadows-of-the-forest",
+  "version": "1.0.0",
+  "description": "ظلال الغابة — لعبة سولز لايك عربية تعمل في المتصفح",
+  "private": true,
+  "scripts": {
+    "test": "node tests/checkmaps.js && node tests/smoke.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}
